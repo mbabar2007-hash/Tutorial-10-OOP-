@@ -1,4 +1,4 @@
-# Polymorphic Sorting (Tutorial 8)
+# Polymorphic Sorting (Tutorial 10)
 
 SOFE 2710U Object Oriented Programming and Design, Ontario Tech University
 
